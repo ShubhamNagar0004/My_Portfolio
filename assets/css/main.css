@@ -787,28 +787,38 @@ section,
   padding-bottom: 80px;
 }
 
-.hero img {
+/* .hero img {
   position: absolute;
   inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   z-index: 1;
-}
+} */
 
-.hero:before {
+/* .hero:before {
   content: "";
   background: color-mix(in srgb, var(--background-color), transparent 30%);
   position: absolute;
   inset: 0;
   z-index: 2;
   border-radius: 0;
+} */
+
+.hero-profile-img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 3px solid darkgreen;
 }
 
 .hero .container {
   position: relative;
-  z-index: 3;
+  /* z-index: 3; */
 }
 
 .hero h2 {
@@ -862,6 +872,12 @@ section,
 
   .hero p {
     font-size: 20px;
+  }
+
+  .hero-profile-img {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 30px;
   }
 }
 
@@ -1391,7 +1407,12 @@ section,
   width: 100%;
 }
 
-.about .content-wrapper .skills-showcase .skills-list .skill-item .skill-percent {
+.about
+  .content-wrapper
+  .skills-showcase
+  .skills-list
+  .skill-item
+  .skill-percent {
   font-size: 14px;
   font-weight: 700;
   color: var(--accent-color);
@@ -1399,7 +1420,12 @@ section,
 }
 
 /* Hide textual percent labels (we'll show filled color only) */
-.about .content-wrapper .skills-showcase .skills-list .skill-item .skill-percent {
+.about
+  .content-wrapper
+  .skills-showcase
+  .skills-list
+  .skill-item
+  .skill-percent {
   display: none;
 }
 
@@ -1417,7 +1443,13 @@ section,
   padding: 2px; /* small padding to give subtle inset if needed */
 }
 
-.about .content-wrapper .skills-showcase .skills-list .skill-item .progress .progress-bar {
+.about
+  .content-wrapper
+  .skills-showcase
+  .skills-list
+  .skill-item
+  .progress
+  .progress-bar {
   width: 100% !important; /* ensure full fill */
   background: var(--accent-color) !important;
   box-shadow: none;
